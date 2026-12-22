@@ -1,0 +1,16 @@
+---
+title: "Talks and teaching"
+description: "Presentations, courses and training."
+---
+
+```{=html}
+<ol class="timeline">
+  <li><span class="when">2025</span><div><b>Advanced Text Mining: a 40-hour course</b><span>Online course for the data science programme of Brazil's National Council of Justice (CNJ): clustering, classification, topic models, sentiment analysis and LLMs in R and Python. <a href="https://www.cnj.jus.br/curso-de-ciencia-de-dados-aplicada-ao-poder-judiciario/capacitacoes-autoinstrucionais/mineracao-de-textos-avancado/">Course page (Portuguese)</a></span></div></li>
+  <li><span class="when">2025</span><div><b>FAO Science and Innovation Forum and World Food Forum, Rome</b><span>Presented FAO Data Lab project outputs to partners and stakeholders.</span></div></li>
+  <li><span class="when">2024</span><div><b>World Food Forum, Rome</b><span>Topics Stories, AI-assisted stories built on news indicators, shown on an interactive kiosk.</span></div></li>
+  <li><span class="when">2023</span><div><b>Unpacking global news with R: a database of more than 25 million articles</b><span>Invited talk (in Portuguese), Statistics Week, Universidade Federal de Juiz de Fora.</span></div></li>
+  <li><span class="when">2023</span><div><b>LatinR 2023, Montevideo, Uruguay</b><span>Early-warning tools built in R: Topics Explorer and Data Lab Trends.</span></div></li>
+  <li><span class="when">2023</span><div><b>Ninth International Conference on Agricultural Statistics (ICAS IX), Washington, DC</b><span>A paper on food price nowcasting and monitoring, and a presentation of the FAO Data Lab's early-warning tools. Hosted by the World Bank, 17–19 May 2023. <a href="https://www.worldbank.org/en/events/2023/01/17/the-ninth-international-conference-on-agricultural-statistics-icas-ix">Conference page</a></span></div></li>
+  <li><span class="when">2019</span><div><b>Shiny and version control for FAO consultants</b><span>Training on building Shiny dashboards and working with Git, GitHub and Bitbucket.</span></div></li>
+</ol>
+```

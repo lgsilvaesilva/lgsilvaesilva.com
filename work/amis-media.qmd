@@ -1,0 +1,41 @@
+---
+title: "Media sentiment for agricultural markets"
+description: "Commodity- and theme-level media indicators for the Agricultural Market Information System (AMIS)."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>FAO Data Lab, for AMIS</dd></div>
+  <div><dt>When</dt><dd>2026</dd></div>
+  <div><dt>Role</dt><dd>Pipeline, classifiers, explorer app</dd></div>
+  <div><dt>Stack</dt><dd>Python, R, Shiny, LLMs, Solr</dd></div>
+</dl>
+```
+
+## The problem
+
+Market analysts follow wheat, maize, rice, soybeans, vegetable oils and fertilizers. They need to know when media coverage of a commodity shifts, and why, without reading thousands of articles.
+
+## What I built
+
+- New news sources added to the ingestion pipeline, harmonised with the existing news database.
+- Fine-tuned **commodity classifiers** and **thematic classifiers** (production, trade, utilization, stocks), applied to article chunks so that an article mentioning several commodities is tagged precisely. Commodity-theme pairs such as *Wheat + Trade* are assigned only when both signals appear in the same passage.
+- Training data built with **large language models as labellers** of real news excerpts, guided by written annotation rules, then reviewed and compared with expert judgement.
+- The **AMIS Media Sentiment Explorer**, a Shiny app for media volume, sentiment, country attention, keywords and narratives, with monthly indicators and weekly ones where volumes allow.
+
+## Validation
+
+The unified classifier, a multilingual XLM-R model that tags six commodities and four themes in one pass, reaches a macro F1 of 0.82 on held-out test data, with per-label F1 from 0.67 (stocks) to 0.91 (fertilizers). The model and its full evaluation are public on [Hugging Face](https://huggingface.co/faodl/amis-unified-multilabel-xlmr), alongside the single-label commodity and theme classifiers.
+
+Model outputs were also checked against expert labels and against market-fundamentals proxies. One case study followed how coverage of shipping risk in the Strait of Hormuz surfaced in fertilizer market narratives.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="vulnerability-maps.html"><span>Next:</span>Vulnerability and nutrition risk maps</a>
+</div>
+```

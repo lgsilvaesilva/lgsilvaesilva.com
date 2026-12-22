@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "work/*.qmd"
+  resources:
+    - CNAME
+    - assets/fonts/
+
+website:
+  title: "Luís G. Silva e Silva"
+  description: "Statistician and data scientist. Early-warning, NLP and Shiny tools for food security and public health."
+  site-url: "https://lgsilvaesilva.com"
+  favicon: assets/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    title: "lgsilvaesilva"
+    logo: assets/favicon.svg
+    logo-alt: ""
+    collapse-below: md
+    right:
+      - text: "Work"
+        href: work/index.qmd
+      - text: "Papers"
+        href: publications.qmd
+      - text: "Talks"
+        href: talks.qmd
+      - text: "About"
+        href: about.qmd
+  page-footer:
+    left: "© 2026 Luís G. Silva e Silva"
+    right:
+      - text: "Email"
+        href: "mailto:hello@lgsilvaesilva.com"
+      - text: "LinkedIn"
+        href: "https://www.linkedin.com/in/lgsilvaesilva/"
+      - text: "GitHub"
+        href: "https://github.com/lgsilvaesilva"
+      - text: "Google Scholar"
+        href: "https://scholar.google.com/citations?user=1kKE5_EAAAAJ"
+
+format:
+  html:
+    theme: assets/bench.scss
+    css: assets/fonts.css
+    toc: false
+    smooth-scroll: false
+    anchor-sections: false
+    code-copy: false
+    link-external-icon: false
+    link-external-newwindow: false
+    lang: en

@@ -1,0 +1,32 @@
+---
+title: "FairSplit"
+description: "A Shiny app that splits people into balanced teams using several individual attributes at once."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>With</dt><dd>Douglas R. Mesquita Azevedo</dd></div>
+  <div><dt>When</dt><dd>2021</dd></div>
+  <div><dt>Stack</dt><dd>R, Shiny, optimisation</dd></div>
+  <div><dt>Recognition</dt><dd>Honorable Mention, Shiny Contest 2021</dd></div>
+</dl>
+```
+
+## What it does
+
+FairSplit divides a group into teams that are as balanced as possible across several attributes (skill, experience, background and so on), rather than one attribute at a time.
+
+## Recognition
+
+Honorable Mention in the 3rd Annual Shiny Contest, run by Posit (then RStudio) in 2021. See the [contest results](https://posit.co/blog/winners-of-the-3rd-annual-shiny-contest) and the [submission](https://forum.posit.co/t/fairsplit-shiny-contest-submission/104752).
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="food-prices.html"><span>Next:</span>Daily food price acceleration and nowcasting</a>
+</div>
+```

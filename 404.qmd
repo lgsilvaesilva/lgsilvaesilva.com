@@ -1,0 +1,6 @@
+---
+title: "No signal"
+description: "Nothing is plugged into this address."
+---
+
+The page you asked for isn't here. Try the [home page](/index.html), the [work](/work/index.html), or write to [hello@lgsilvaesilva.com](mailto:hello@lgsilvaesilva.com).

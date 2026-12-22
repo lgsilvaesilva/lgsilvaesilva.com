@@ -1,0 +1,38 @@
+---
+title: "Work"
+description: "Projects I've led, built or contributed to, from FAO early-warning tools to public-health statistics in Brazil."
+---
+
+```{=html}
+<section class="work-group" aria-labelledby="g1">
+  <h2 id="g1">Food security and markets</h2>
+  <ol class="runs">
+    <li><a href="food-prices.html"><span class="run__tag">Food prices</span><span class="run__title">Daily food price acceleration and nowcasting</span><span class="run__line">Flags abnormal food price rises within days and nowcasts food inflation.</span><span class="run__years">2020–2026</span></a></li>
+    <li><a href="media-sentiment.html"><span class="run__tag">Media</span><span class="run__title">News sentiment for food and agriculture</span><span class="run__line">Topic and sentiment indicators from 25M+ news articles and posts in 192 countries.</span><span class="run__years">2020–2025</span></a></li>
+    <li><a href="amis-media.html"><span class="run__tag">Markets</span><span class="run__title">Media sentiment for agricultural markets</span><span class="run__line">Commodity and theme classifiers and an explorer app for AMIS.</span><span class="run__years">2026</span></a></li>
+    <li><a href="vulnerability-maps.html"><span class="run__tag">Maps</span><span class="run__title">Vulnerability and nutrition risk maps</span><span class="run__line">District-level indices and Bayesian spatio-temporal models for crisis settings.</span><span class="run__years">2022–2026</span></a></li>
+  </ol>
+</section>
+<section class="work-group" aria-labelledby="g2">
+  <h2 id="g2">Text and policy</h2>
+  <ol class="runs">
+    <li><a href="policy-nlp.html"><span class="run__tag">Policy</span><span class="run__title">Reading policy documents at scale</span><span class="run__line">Paris21, MetroPolicy and classifiers for SDG targets and G20 policy types.</span><span class="run__years">2020–2025</span></a></li>
+    <li><a href="cowords.html"><span class="run__tag">Research</span><span class="run__title">COWORDS: comparable word clouds</span><span class="run__line">An MCMC layout where shared words keep their place across clouds.</span><span class="run__years">2013–2018</span></a></li>
+  </ol>
+</section>
+<section class="work-group" aria-labelledby="g3">
+  <h2 id="g3">Public health in Brazil</h2>
+  <ol class="runs">
+    <li><a href="infosas.html"><span class="run__tag">Health</span><span class="run__title">InfoSAS: anomaly detection for the SUS</span><span class="run__line">Fraud and anomaly surveillance across tens of thousands of payment series.</span><span class="run__years">2012–2016</span></a></li>
+    <li><a href="code-ecg.html"><span class="run__tag">Health</span><span class="run__title">CODE: outcomes in digital electrocardiography</span><span class="run__line">Prognosis modelling on four million ECGs from a state telehealth network.</span><span class="run__years">2017–2018</span></a></li>
+    <li><a href="arouca.html"><span class="run__tag">Health</span><span class="run__title">Arouca and spGoogle</span><span class="run__line">R tools and maps of Brazil's health workforce; national award in 2013.</span><span class="run__years">2010–2013</span></a></li>
+  </ol>
+</section>
+<section class="work-group" aria-labelledby="g4">
+  <h2 id="g4">Data engineering and open source</h2>
+  <ol class="runs">
+    <li><a href="fisheries-trade.html"><span class="run__tag">Data</span><span class="run__title">Fisheries trade data and faoebx</span><span class="run__line">Trade-data pipelines, an R bridge between FAO systems, and a validation app.</span><span class="run__years">2019–2026</span></a></li>
+    <li><a href="fairsplit.html"><span class="run__tag">Shiny</span><span class="run__title">FairSplit</span><span class="run__line">Balanced team splits on many attributes; Shiny Contest Honorable Mention.</span><span class="run__years">2021</span></a></li>
+  </ol>
+</section>
+```

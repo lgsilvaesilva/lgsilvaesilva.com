@@ -1,0 +1,37 @@
+---
+title: "CODE: outcomes in digital electrocardiography"
+description: "Machine learning and statistical modelling on millions of ECGs from the Telehealth Network of Minas Gerais."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>UFMG Medical School</dd></div>
+  <div><dt>When</dt><dd>2017–2018</dd></div>
+  <div><dt>Role</dt><dd>Data scientist, research fellow</dd></div>
+  <div><dt>Data</dt><dd>4M+ digital ECGs</dd></div>
+</dl>
+```
+
+## The study
+
+The Clinical Outcomes in Digital Electrocardiography (CODE) study is a retrospective study built on the digital ECG database of the Telehealth Network of Minas Gerais. The network serves more than 800 municipalities and has recorded more than four million ECGs since 2006.
+
+## My role
+
+Finding patterns that improve medical prognosis, using machine learning and statistical modelling, starting with mortality in patients with atrial fibrillation.
+
+## Related work
+
+- Paixão, G., Silva e Silva, L. G., et al. (2018). *Clinical outcomes in digital electrocardiography: evaluation of mortality in atrial fibrillation.* Circulation 138 (Suppl 1), abstract 16594. [doi:10.1161/circ.138.suppl_1.16594](https://doi.org/10.1161/circ.138.suppl_1.16594)
+- With the same group: the effect of a pre-hospital ambulance system on heart-attack mortality, which won Best Original Article 2022 in Arquivos Brasileiros de Cardiologia ([doi:10.36660/abc.20210953](https://doi.org/10.36660/abc.20210953)).
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="arouca.html"><span>Next:</span>Arouca and spGoogle: mapping Brazil's health workforce</a>
+</div>
+```

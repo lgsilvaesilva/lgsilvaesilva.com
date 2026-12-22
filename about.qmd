@@ -1,0 +1,43 @@
+---
+title: "About"
+description: "Statistician from Minas Gerais, Brazil. I build the statistics and the software around them."
+---
+
+I'm Luís Gustavo Silva e Silva. Yes, two Silvas: in Brazil many people carry both their mother's and their father's surnames. I hold a PhD and an MSc in Statistics from the Universidade Federal de Minas Gerais and a BSc in Statistics from the Universidade Federal de Juiz de Fora.
+
+My work sits where statistical method meets production software. I've built nowcasting and early-warning tools, NLP classifiers for news and policy documents, small-area and Bayesian spatial models, and many Shiny apps people use every day. Today I'm a Senior Software Engineer and Shiny Career Leader at [Appsilon](https://www.appsilon.com).
+
+I like problems where the data is large, messy and spread over many sources, and the answer has to reach someone who will act on it.
+
+## Experience
+
+```{=html}
+<ol class="timeline">
+  <li><span class="when">2026–now</span><div><b>Appsilon · Senior Software Engineer and Shiny Career Leader</b></div></li>
+  <li><span class="when">2019–2026</span><div><b>FAO, Statistics Division, Data Lab · Data Scientist</b><span>Statistician from 2019, Data Scientist from 2020. Early-warning indicators, food price nowcasting, news and policy NLP, vulnerability mapping, trade-data pipelines.</span></div></li>
+  <li><span class="when">2018–2019</span><div><b>Maio Marketing Integrated Office · Data Scientist</b><span>Online predictive models choosing when to show ads, trained with Spark ML on Hadoop in AWS, monitored in Shiny.</span></div></li>
+  <li><span class="when">2017–2018</span><div><b>UFMG Medical School · Data Scientist, Research Fellow</b><span>Machine learning and statistical modelling on four million ECGs (CODE study).</span></div></li>
+  <li><span class="when">2015–2017</span><div><b>Independent statistical consulting</b><span>Marketing budget optimisation, a recommender and sales-forecasting web service built with plumber, and an R package for a socio-environmental sustainability index.</span></div></li>
+  <li><span class="when">2011–2017</span><div><b>Avalia Educacional (Santillana Brasil) · Statistical Coordinator</b><span>Item response theory scoring and balanced incomplete block test designs for large education assessments in Brazil and Mexico; coordinated a team of four.</span></div></li>
+  <li><span class="when">2010–2016</span><div><b>UFMG, Department of Computer Science · Research Fellow</b><span>InfoSAS anomaly detection for the Ministry of Health; spGoogle and aRouca R packages.</span></div></li>
+  <li><span class="when">2010–2011</span><div><b>CAEd, Universidade Federal de Juiz de Fora · Educational Measurement Analyst</b><span>Item response theory and hierarchical models on national assessments of about half a million students.</span></div></li>
+</ol>
+```
+
+## Education
+
+```{=html}
+<ol class="timeline">
+  <li><span class="when">2013–2017</span><div><b>PhD in Statistics · Universidade Federal de Minas Gerais</b><span>Thesis: COWORDS, a probabilistic model for text visualization. Research visit at Simon Fraser University, Canada.</span></div></li>
+  <li><span class="when">2011–2013</span><div><b>MSc in Statistics · Universidade Federal de Minas Gerais</b><span>R and Google Maps for georeferenced health data. First place, Science and Technology Incentive Award for the SUS.</span></div></li>
+  <li><span class="when">2007–2010</span><div><b>BSc in Statistics · Universidade Federal de Juiz de Fora</b><span>Regression estimators for skewed data, with the EM algorithm.</span></div></li>
+</ol>
+```
+
+## Languages
+
+Portuguese (native), English (fluent), Spanish (intermediate).
+
+## Contact
+
+[hello@lgsilvaesilva.com](mailto:hello@lgsilvaesilva.com) · [LinkedIn](https://www.linkedin.com/in/lgsilvaesilva/) · [GitHub](https://github.com/lgsilvaesilva) · [Google Scholar](https://scholar.google.com/citations?user=1kKE5_EAAAAJ)

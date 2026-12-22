@@ -1,0 +1,34 @@
+---
+title: "Fisheries trade data and the faoebx package"
+description: "Getting international trade data into FAO's statistical systems quickly and reliably."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>FAO Statistics Division</dd></div>
+  <div><dt>When</dt><dd>2019–2026</dd></div>
+  <div><dt>Role</dt><dd>Statistician, R developer</dd></div>
+  <div><dt>Stack</dt><dd>R, Shiny, SWS, EBX5</dd></div>
+</dl>
+```
+
+## What I did
+
+My first year at FAO was spent on trade data from EUROSTAT, UN COMTRADE and TDM, first for fisheries, then helping the organisation process all trade data quickly and efficiently.
+
+- I wrote **faoebx**, an R package that connects FAO's Statistical Working System (SWS) to its EBX5 reference-data platform. Other consultants built their own packages and Shiny interfaces on top of it.
+- Imputation, validation and outlier routines inside the SWS, with their documentation.
+- The **Fisheries Trade Shiny app**, later extended with historical views of outliers, a rebuilt historical pipeline and better handling of data gaps through mirrored trade flows.
+- Training for FAO consultants on Shiny dashboards and version control (GitHub, Bitbucket).
+- In 2026, full documentation of the workflow's data lifecycle: tables, plugins, mirroring and outlier logic.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="fairsplit.html"><span>Next:</span>FairSplit</a>
+</div>
+```

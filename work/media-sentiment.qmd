@@ -1,0 +1,45 @@
+---
+title: "News sentiment for food and agriculture"
+description: "Turning global news and social media into topic, sentiment and attention indicators that show what the world is worried about, country by country."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>FAO Data Lab</dd></div>
+  <div><dt>When</dt><dd>2020–2025</dd></div>
+  <div><dt>Role</dt><dd>Classifiers, indicators, dashboards</dd></div>
+  <div><dt>Stack</dt><dd>R, Python, transformers, Shiny, Solr</dd></div>
+</dl>
+```
+
+## The problem
+
+Crises often show up in the news before they show up in statistics. FAO wanted early signals on topics like food prices, food security, social unrest and climate shocks, for every country, in many languages.
+
+## What I built
+
+- **Country sentiment.** A sentiment analysis of news published *in* each country and news published *about* it, so analysts can compare a country's own mood with how the world sees it. It started from the tweets of newspaper accounts in about 150 countries.
+- **Topics Explorer and Data Lab Trends.** Two dashboards on the FAO Data Lab that track how much the press talks about topics tied to the Sustainable Development Goals, and how that attention shifts. Behind them is a database of more than 25 million articles and posts covering 192 countries.
+- **Topic classifiers.** First one binary classifier per topic in seven languages; later a multilingual, multi-label model from the BERT family that reads articles in over 100 languages. Training sets were built to separate real target articles from keyword noise.
+- **Topics Stories.** An AI-assisted layer that turns the indicators into short stories about key moments for a country and topic. It was shown on an interactive kiosk at the World Food Forum 2024.
+
+## Method
+
+Transformer-based classification, lexicon and model-based sentiment, keyword extraction and time-series indicators, versioned and deployed with `vetiver` and `pins`.
+
+## See it live
+
+- [Topics Explorer](https://www.fao.org/datalab/early-warnings/topics-explorer/en) ([open the tool](https://foodandagricultureorganization.shinyapps.io/topics-explorer-news/))
+- [Data Lab Trends](https://www.fao.org/datalab/early-warnings/data-lab-trends/en) ([open the tool](https://foodandagricultureorganization.shinyapps.io/datalab-trends-news/))
+- Presented at [LatinR 2023](../talks.html) in Montevideo, Uruguay.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="amis-media.html"><span>Next:</span>Media sentiment for agricultural markets</a>
+</div>
+```

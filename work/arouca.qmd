@@ -1,0 +1,34 @@
+---
+title: "Arouca and spGoogle: mapping Brazil's health workforce"
+description: "R tools linking statistical maps to Google Maps, and a map of where people must travel to reach enough health professionals."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>UFMG, MSc in Statistics</dd></div>
+  <div><dt>When</dt><dd>2010–2013</dd></div>
+  <div><dt>Role</dt><dd>Research fellow, R package author</dd></div>
+  <div><dt>Award</dt><dd>1st place, SUS S&amp;T Incentive Award 2013</dd></div>
+</dl>
+```
+
+## What I built
+
+- **spGoogle**, an R package that sends R map output to Google Maps and Google Earth in an intuitive way, with empirical Bayes estimates for rates.
+- **aRouca**, tools behind the Arouca platform, which brings together data on health professionals in Brazil's Unified Health System (SUS), including where they trained and where they work now.
+- A map of the distance that people living in regions with few health professionals must travel to reach a region that can support them.
+
+## Recognition
+
+This work, my master's dissertation *New tools for visualization of georeferenced data: an integration between R and Google Maps*, won first place in the 2013 Science and Technology Incentive Award for the SUS, from Brazil's Ministry of Health.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="fisheries-trade.html"><span>Next:</span>Fisheries trade data and the faoebx package</a>
+</div>
+```

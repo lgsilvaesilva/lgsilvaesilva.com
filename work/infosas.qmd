@@ -1,0 +1,36 @@
+---
+title: "InfoSAS: anomaly detection for the SUS"
+description: "Surveillance of public health payments across tens of thousands of time series, for Brazil's Ministry of Health."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>UFMG, Department of Computer Science</dd></div>
+  <div><dt>When</dt><dd>2012–2016</dd></div>
+  <div><dt>Role</dt><dd>Research assistant, time-series methods</dd></div>
+  <div><dt>Funding</dt><dd>Brazilian Ministry of Health</dd></div>
+</dl>
+```
+
+## The problem
+
+Brazil's Unified Health System (SUS) pays thousands of providers for millions of procedures. The Ministry of Health wanted an automatic way to flag anomalies and possible fraud in those payments.
+
+## What I did
+
+As part of a team of statisticians and computer scientists, I developed and implemented time-series methods and the analysis and visualisation of results. There was one series for each provider and each specific procedure: tens of thousands of series, too diverse for any single model such as ARIMA or a latent-structure Bayesian model.
+
+## Method
+
+Several detection methods, each suited to different series behaviour, were combined into global scores that rank providers and procedures for review. The project taught me to treat a vast, heterogeneous dataset as many problems at once.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="code-ecg.html"><span>Next:</span>CODE: outcomes in digital electrocardiography</a>
+</div>
+```

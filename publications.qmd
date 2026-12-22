@@ -1,0 +1,27 @@
+---
+title: "Papers"
+description: "Peer-reviewed articles, a book chapter, conference abstracts and theses. Full list on Google Scholar."
+---
+
+```{=html}
+<h2>Articles and chapters</h2>
+<ol class="pubs">
+  <li><span class="yr">2024</span><div><b>Food price inflation nowcasting and monitoring</b><span>Silva e Silva, L. G., Mongeau Ospina, C. A. &amp; Fabi, C. Statistical Journal of the IAOS, 40(2), 325–339.</span><a href="https://doi.org/10.3233/SJI-230083">doi:10.3233/SJI-230083</a></div></li>
+  <li><span class="yr">2022</span><div><b>Assessment of the impact of the implementation of a pre-hospital ambulance system on acute myocardial infarction mortality in a developing country</b><span>Vieira, R. C. P., Marcolino, M. S., Silva e Silva, L. G., Pereira, D. N., Nascimento, B. R., Jorge, A. O. &amp; Ribeiro, A. L. P. Arquivos Brasileiros de Cardiologia, 119(5), 756–763. Best Original Article 2022, SBC Awards.</span><a href="https://doi.org/10.36660/abc.20210953">doi:10.36660/abc.20210953</a></div></li>
+  <li><span class="yr">2022</span><div><b>The FAO Data Lab on statistical innovation and the use of big data for the production of international statistics</b><span>Fabi, C., Mongeau Ospina, C. A., Rosero Moncayo, J. &amp; Silva e Silva, L. G. Statistical Journal of the IAOS, 38(3), 995–1007.</span><a href="https://doi.org/10.3233/SJI-220052">doi:10.3233/SJI-220052</a></div></li>
+  <li><span class="yr">2018</span><div><b>COWORDS: a probabilistic model for multiple word clouds</b><span>Silva e Silva, L. G. &amp; Assunção, R. M. Journal of Applied Statistics, 45(15), 2697–2717.</span><a href="https://doi.org/10.1080/02664763.2018.1435633">doi:10.1080/02664763.2018.1435633</a></div></li>
+  <li><span class="yr">2014</span><div><b>Spatial analysis</b><span>Assunção, R. M., Costa, M. A., Prates, M. O. &amp; Silva e Silva, L. G. In A. Charpentier (Ed.), Computational Actuarial Science with R (pp. 207–255). CRC Press.</span><a href="https://doi.org/10.1201/b17230-11">doi:10.1201/b17230-11</a></div></li>
+</ol>
+
+<h2>Conference abstracts</h2>
+<ol class="pubs">
+  <li><span class="yr">2019</span><div><b>Evaluation of the impact of the implementation of a pre-hospital ambulance system on acute myocardial infarction mortality</b><span>Vieira, R. C. P., Marcolino, M. S., Silva e Silva, L. G., Jorge, A. O. &amp; Ribeiro, A. L. P. European Heart Journal, 40 (Suppl 1), P5520.</span><a href="https://doi.org/10.1093/eurheartj/ehz746.0468">doi:10.1093/eurheartj/ehz746.0468</a></div></li>
+  <li><span class="yr">2018</span><div><b>Clinical outcomes in digital electrocardiography: evaluation of mortality in atrial fibrillation (CODE study)</b><span>Paixão, G., Silva e Silva, L. G., et al. Circulation, 138 (Suppl 1), abstract 16594.</span><a href="https://doi.org/10.1161/circ.138.suppl_1.16594">doi:10.1161/circ.138.suppl_1.16594</a></div></li>
+</ol>
+
+<h2>Theses</h2>
+<ol class="pubs">
+  <li><span class="yr">2017</span><div><b>COWORDS: a probabilistic model for text visualization</b><span>PhD thesis in Statistics, Universidade Federal de Minas Gerais. Advisor: Renato M. Assunção.</span><a href="https://www.est.ufmg.br/portal/wp-content/uploads/2023/01/48-tese_luis_gustavo_silva_e_silva.pdf">PDF</a></div></li>
+  <li><span class="yr">2013</span><div><b>New tools for visualization of georeferenced data: an integration between R and Google Maps</b><span>MSc dissertation in Statistics, Universidade Federal de Minas Gerais. First place, Science and Technology Incentive Award for the SUS, 2013.</span></div></li>
+</ol>
+```

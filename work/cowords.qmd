@@ -1,0 +1,38 @@
+---
+title: "COWORDS: comparable word clouds"
+description: "A probabilistic model that lays out many word clouds at once, so that shared words keep the same position in every cloud."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>UFMG, PhD in Statistics</dd></div>
+  <div><dt>When</dt><dd>2013–2018</dd></div>
+  <div><dt>Advisor</dt><dd>Prof. Renato M. Assunção</dd></div>
+  <div><dt>Visit</dt><dd>Simon Fraser University, Canada</dd></div>
+</dl>
+```
+
+## The problem
+
+Word clouds are easy to read but impossible to compare: the same word lands in a different place in each cloud.
+
+## The idea
+
+COWORDS builds one cloud per document, and any word shared by several documents sits in the same position in all of them. The layout is drawn from a probability distribution in which the most probable configurations are the visually desirable ones (compact, without overlaps), and it is explored with Markov chain Monte Carlo.
+
+## Publication
+
+Silva e Silva, L. G. & Assunção, R. M. (2018). *COWORDS: a probabilistic model for multiple word clouds.* Journal of Applied Statistics, 45(15), 2697–2717. [doi:10.1080/02664763.2018.1435633](https://doi.org/10.1080/02664763.2018.1435633)
+
+Part of this research was done during a research visit at Simon Fraser University, Canada.
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="infosas.html"><span>Next:</span>InfoSAS: anomaly detection for the SUS</a>
+</div>
+```

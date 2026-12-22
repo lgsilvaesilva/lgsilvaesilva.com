@@ -1,0 +1,48 @@
+---
+title: "Reading policy documents at scale"
+description: "Measuring how policies use statistics, and classifying national policy documents against the SDGs and other frameworks."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>FAO Data Lab, with FAO policy teams</dd></div>
+  <div><dt>When</dt><dd>2020–2025</dd></div>
+  <div><dt>Role</dt><dd>Methods, models, APIs</dd></div>
+  <div><dt>Stack</dt><dd>R, Python, sentence transformers, SetFit</dd></div>
+</dl>
+```
+
+## The problem
+
+Countries publish thousands of policy documents. Policy analysts need to know which ones address a goal, a target or a type of measure, and reading them all by hand does not scale.
+
+## What I built
+
+- **Paris21 indicator.** I rebuilt and extended the tool that measures how food and agricultural statistics are used in policy documents from FAOLEX. It added graded levels of statistical use, from simple mentions to analytical use.
+- **MetroPolicy** (Measure Topic Relevance in Policy Documents). A generalisation of that approach to any topic, with a Shiny interface.
+- **Policy classifiers.** In collaboration with FAO's policy analysis team, models that tag policy frameworks and decisions with:
+  - the actions in FAO's roadmap for achieving SDG 2 without breaching the 1.5 °C threshold
+  - the Sustainable Development Goals and targets they address
+  - G20 policy instrument types.
+
+  The models are served through APIs and a batch workflow.
+
+## Method
+
+Documents are split into sentences, embedded with sentence transformers and compared with rich descriptions of each target concept. Few-shot models (SetFit) are trained with expert-written and synthetic examples. Experts review the flagged passages to calibrate thresholds.
+
+## See it
+
+- [Building Metrics on Policy](https://www.fao.org/datalab/analysis-of-documents/policies-and-legislation-analysis/office-of-the-chief-statistician/en): MetroPolicy, built with PARIS21, the OECD and FAO's Office of the Chief Statistician
+- Several of the policy classifiers are public on [Hugging Face](https://huggingface.co/faodl)
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="cowords.html"><span>Next:</span>COWORDS: comparable word clouds</a>
+</div>
+```

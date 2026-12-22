@@ -1,0 +1,50 @@
+---
+title: "Daily food price acceleration and nowcasting"
+description: "Spotting unusual food price rises within days, and estimating food inflation before official figures are published."
+---
+
+```{=html}
+<dl class="spec">
+  <div><dt>Where</dt><dd>FAO Data Lab, Statistics Division</dd></div>
+  <div><dt>When</dt><dd>2020–2026</dd></div>
+  <div><dt>Role</dt><dd>Design, modelling, dashboard, maintenance</dd></div>
+  <div><dt>Stack</dt><dd>R, Shiny, time series, cloud jobs</dd></div>
+</dl>
+```
+
+## The problem
+
+Official food price indices arrive weeks after the month ends. During the COVID-19 pandemic, FAO needed to know sooner where food prices were moving abnormally, while there was still time to act.
+
+## What I built
+
+Two linked tools, published on the [FAO Data Lab](https://www.fao.org/datalab/en) as part of FAO's analytics on the pandemic's impact on food chains:
+
+- **Daily Food Price Acceleration Monitor.** Flags abnormal growth or acceleration in food prices over the last days or weeks, country by country, using daily price data.
+- **Food price nowcasting.** Estimates current food price inflation from daily data before the official monthly figures are released.
+
+The pipeline runs automatically and feeds an interactive dashboard. In 2024 the exchange-rate provider it depended on was discontinued; I moved the pipeline to a new source covering 191 currencies, with no interruption to the dashboard.
+
+## Method
+
+Daily series are cleaned, converted to a common currency and aggregated. Acceleration is measured on smoothed growth rates against each series' own history, and nowcasts combine the daily signal with the official monthly index.
+
+## Outcome
+
+The method is published as *Food price inflation nowcasting and monitoring* (Statistical Journal of the IAOS, 2024, [doi:10.3233/SJI-230083](https://doi.org/10.3233/SJI-230083)). The tool has been maintained in production through 2026.
+
+## See it live
+
+- [Daily Food Prices Monitoring and Food Inflation Nowcasting](https://www.fao.org/datalab/early-warnings/food-prices/en), on the FAO Data Lab
+- [The tool itself](https://foodandagricultureorganization.shinyapps.io/dl_foodprices/)
+
+```{=html}
+<div class="case-close">
+  <p>Working on something like this? Let's talk.</p>
+  <div class="close__actions">
+    <a class="key key--primary" href="mailto:hello@lgsilvaesilva.com">hello@lgsilvaesilva.com</a>
+    <a class="key" href="index.html">All projects</a>
+  </div>
+  <a class="case-close__next" href="media-sentiment.html"><span>Next:</span>News sentiment for food and agriculture</a>
+</div>
+```

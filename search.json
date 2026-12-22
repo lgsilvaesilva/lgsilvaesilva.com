@@ -1,0 +1,366 @@
+[
+  {
+    "objectID": "work/vulnerability-maps.html",
+    "href": "work/vulnerability-maps.html",
+    "title": "Vulnerability and nutrition risk maps",
+    "section": "",
+    "text": "WhereFAO Data Lab, with FAO emergency programmes\n  When2022–2026\n  RoleStatistical modelling, workflow, reporting\n  StackR, INLA, survey statistics, GIS"
+  },
+  {
+    "objectID": "work/vulnerability-maps.html#the-problem",
+    "href": "work/vulnerability-maps.html#the-problem",
+    "title": "Vulnerability and nutrition risk maps",
+    "section": "The problem",
+    "text": "The problem\nHousehold surveys in crisis settings are expensive and sparse. Planners still need to know, district by district, where vulnerability is highest."
+  },
+  {
+    "objectID": "work/vulnerability-maps.html#what-i-built",
+    "href": "work/vulnerability-maps.html#what-i-built",
+    "title": "Vulnerability and nutrition risk maps",
+    "section": "What I built",
+    "text": "What I built\n\nVulnerability maps combining household survey indicators from FAO’s Data in Emergencies (DIEM) surveys with contextual and population data into a composite index at governorate and district level. The work covered Syria first, then Iraq and Lebanon.\nA pipeline to extend the coverage and granularity of household data: survey preparation, estimation at the target administrative level, imputation of missing context, and model-based expansion.\nA reusable workflow in which each country’s settings live in one documented parameter block, so a colleague can run a new country without touching the code.\nA Bayesian spatio-temporal model (INLA) that estimates acute malnutrition prevalence across administrative levels and time in South Sudan, with an AI assistant that helps users query and interpret the results."
+  },
+  {
+    "objectID": "work/vulnerability-maps.html#method",
+    "href": "work/vulnerability-maps.html#method",
+    "title": "Vulnerability and nutrition risk maps",
+    "section": "Method",
+    "text": "Method\nDirect survey estimates where samples allow, and model-based estimates validated by leave-one-district-out cross-validation against simple benchmarks where they don’t. Estimates that fail the validation gate are left out and documented, not published.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Reading policy documents at scale"
+  },
+  {
+    "objectID": "work/media-sentiment.html",
+    "href": "work/media-sentiment.html",
+    "title": "News sentiment for food and agriculture",
+    "section": "",
+    "text": "WhereFAO Data Lab\n  When2020–2025\n  RoleClassifiers, indicators, dashboards\n  StackR, Python, transformers, Shiny, Solr"
+  },
+  {
+    "objectID": "work/media-sentiment.html#the-problem",
+    "href": "work/media-sentiment.html#the-problem",
+    "title": "News sentiment for food and agriculture",
+    "section": "The problem",
+    "text": "The problem\nCrises often show up in the news before they show up in statistics. FAO wanted early signals on topics like food prices, food security, social unrest and climate shocks, for every country, in many languages."
+  },
+  {
+    "objectID": "work/media-sentiment.html#what-i-built",
+    "href": "work/media-sentiment.html#what-i-built",
+    "title": "News sentiment for food and agriculture",
+    "section": "What I built",
+    "text": "What I built\n\nCountry sentiment. A sentiment analysis of news published in each country and news published about it, so analysts can compare a country’s own mood with how the world sees it. It started from the tweets of newspaper accounts in about 150 countries.\nTopics Explorer and Data Lab Trends. Two dashboards on the FAO Data Lab that track how much the press talks about topics tied to the Sustainable Development Goals, and how that attention shifts. Behind them is a database of more than 25 million articles and posts covering 192 countries.\nTopic classifiers. First one binary classifier per topic in seven languages; later a multilingual, multi-label model from the BERT family that reads articles in over 100 languages. Training sets were built to separate real target articles from keyword noise.\nTopics Stories. An AI-assisted layer that turns the indicators into short stories about key moments for a country and topic. It was shown on an interactive kiosk at the World Food Forum 2024."
+  },
+  {
+    "objectID": "work/media-sentiment.html#method",
+    "href": "work/media-sentiment.html#method",
+    "title": "News sentiment for food and agriculture",
+    "section": "Method",
+    "text": "Method\nTransformer-based classification, lexicon and model-based sentiment, keyword extraction and time-series indicators, versioned and deployed with vetiver and pins."
+  },
+  {
+    "objectID": "work/media-sentiment.html#see-it-live",
+    "href": "work/media-sentiment.html#see-it-live",
+    "title": "News sentiment for food and agriculture",
+    "section": "See it live",
+    "text": "See it live\n\nTopics Explorer (open the tool)\nData Lab Trends (open the tool)\nPresented at LatinR 2023 in Montevideo, Uruguay.\n\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Media sentiment for agricultural markets"
+  },
+  {
+    "objectID": "work/index.html",
+    "href": "work/index.html",
+    "title": "Work",
+    "section": "",
+    "text": "Food security and markets\n  \n    Food pricesDaily food price acceleration and nowcastingFlags abnormal food price rises within days and nowcasts food inflation.2020–2026\n    MediaNews sentiment for food and agricultureTopic and sentiment indicators from 25M+ news articles and posts in 192 countries.2020–2025\n    MarketsMedia sentiment for agricultural marketsCommodity and theme classifiers and an explorer app for AMIS.2026\n    MapsVulnerability and nutrition risk mapsDistrict-level indices and Bayesian spatio-temporal models for crisis settings.2022–2026\n  \n\n\n  Text and policy\n  \n    PolicyReading policy documents at scaleParis21, MetroPolicy and classifiers for SDG targets and G20 policy types.2020–2025\n    ResearchCOWORDS: comparable word cloudsAn MCMC layout where shared words keep their place across clouds.2013–2018\n  \n\n\n  Public health in Brazil\n  \n    HealthInfoSAS: anomaly detection for the SUSFraud and anomaly surveillance across tens of thousands of payment series.2012–2016\n    HealthCODE: outcomes in digital electrocardiographyPrognosis modelling on four million ECGs from a state telehealth network.2017–2018\n    HealthArouca and spGoogleR tools and maps of Brazil's health workforce; national award in 2013.2010–2013\n  \n\n\n  Data engineering and open source\n  \n    DataFisheries trade data and faoebxTrade-data pipelines, an R bridge between FAO systems, and a validation app.2019–2026\n    ShinyFairSplitBalanced team splits on many attributes; Shiny Contest Honorable Mention.2021"
+  },
+  {
+    "objectID": "work/fisheries-trade.html",
+    "href": "work/fisheries-trade.html",
+    "title": "Fisheries trade data and the faoebx package",
+    "section": "",
+    "text": "WhereFAO Statistics Division\n  When2019–2026\n  RoleStatistician, R developer\n  StackR, Shiny, SWS, EBX5"
+  },
+  {
+    "objectID": "work/fisheries-trade.html#what-i-did",
+    "href": "work/fisheries-trade.html#what-i-did",
+    "title": "Fisheries trade data and the faoebx package",
+    "section": "What I did",
+    "text": "What I did\nMy first year at FAO was spent on trade data from EUROSTAT, UN COMTRADE and TDM, first for fisheries, then helping the organisation process all trade data quickly and efficiently.\n\nI wrote faoebx, an R package that connects FAO’s Statistical Working System (SWS) to its EBX5 reference-data platform. Other consultants built their own packages and Shiny interfaces on top of it.\nImputation, validation and outlier routines inside the SWS, with their documentation.\nThe Fisheries Trade Shiny app, later extended with historical views of outliers, a rebuilt historical pipeline and better handling of data gaps through mirrored trade flows.\nTraining for FAO consultants on Shiny dashboards and version control (GitHub, Bitbucket).\nIn 2026, full documentation of the workflow’s data lifecycle: tables, plugins, mirroring and outlier logic.\n\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:FairSplit"
+  },
+  {
+    "objectID": "work/cowords.html",
+    "href": "work/cowords.html",
+    "title": "COWORDS: comparable word clouds",
+    "section": "",
+    "text": "WhereUFMG, PhD in Statistics\n  When2013–2018\n  AdvisorProf. Renato M. Assunção\n  VisitSimon Fraser University, Canada"
+  },
+  {
+    "objectID": "work/cowords.html#the-problem",
+    "href": "work/cowords.html#the-problem",
+    "title": "COWORDS: comparable word clouds",
+    "section": "The problem",
+    "text": "The problem\nWord clouds are easy to read but impossible to compare: the same word lands in a different place in each cloud."
+  },
+  {
+    "objectID": "work/cowords.html#the-idea",
+    "href": "work/cowords.html#the-idea",
+    "title": "COWORDS: comparable word clouds",
+    "section": "The idea",
+    "text": "The idea\nCOWORDS builds one cloud per document, and any word shared by several documents sits in the same position in all of them. The layout is drawn from a probability distribution in which the most probable configurations are the visually desirable ones (compact, without overlaps), and it is explored with Markov chain Monte Carlo."
+  },
+  {
+    "objectID": "work/cowords.html#publication",
+    "href": "work/cowords.html#publication",
+    "title": "COWORDS: comparable word clouds",
+    "section": "Publication",
+    "text": "Publication\nSilva e Silva, L. G. & Assunção, R. M. (2018). COWORDS: a probabilistic model for multiple word clouds. Journal of Applied Statistics, 45(15), 2697–2717. doi:10.1080/02664763.2018.1435633\nPart of this research was done during a research visit at Simon Fraser University, Canada.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:InfoSAS: anomaly detection for the SUS"
+  },
+  {
+    "objectID": "work/arouca.html",
+    "href": "work/arouca.html",
+    "title": "Arouca and spGoogle: mapping Brazil’s health workforce",
+    "section": "",
+    "text": "WhereUFMG, MSc in Statistics\n  When2010–2013\n  RoleResearch fellow, R package author\n  Award1st place, SUS S&T Incentive Award 2013"
+  },
+  {
+    "objectID": "work/arouca.html#what-i-built",
+    "href": "work/arouca.html#what-i-built",
+    "title": "Arouca and spGoogle: mapping Brazil’s health workforce",
+    "section": "What I built",
+    "text": "What I built\n\nspGoogle, an R package that sends R map output to Google Maps and Google Earth in an intuitive way, with empirical Bayes estimates for rates.\naRouca, tools behind the Arouca platform, which brings together data on health professionals in Brazil’s Unified Health System (SUS), including where they trained and where they work now.\nA map of the distance that people living in regions with few health professionals must travel to reach a region that can support them."
+  },
+  {
+    "objectID": "work/arouca.html#recognition",
+    "href": "work/arouca.html#recognition",
+    "title": "Arouca and spGoogle: mapping Brazil’s health workforce",
+    "section": "Recognition",
+    "text": "Recognition\nThis work, my master’s dissertation New tools for visualization of georeferenced data: an integration between R and Google Maps, won first place in the 2013 Science and Technology Incentive Award for the SUS, from Brazil’s Ministry of Health.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Fisheries trade data and the faoebx package"
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks and teaching",
+    "section": "",
+    "text": "2025Advanced Text Mining: a 40-hour courseOnline course for the data science programme of Brazil's National Council of Justice (CNJ): clustering, classification, topic models, sentiment analysis and LLMs in R and Python. Course page (Portuguese)\n  2025FAO Science and Innovation Forum and World Food Forum, RomePresented FAO Data Lab project outputs to partners and stakeholders.\n  2024World Food Forum, RomeTopics Stories, AI-assisted stories built on news indicators, shown on an interactive kiosk.\n  2023Unpacking global news with R: a database of more than 25 million articlesInvited talk (in Portuguese), Statistics Week, Universidade Federal de Juiz de Fora.\n  2023LatinR 2023, Montevideo, UruguayEarly-warning tools built in R: Topics Explorer and Data Lab Trends.\n  2023Ninth International Conference on Agricultural Statistics (ICAS IX), Washington, DCA paper on food price nowcasting and monitoring, and a presentation of the FAO Data Lab's early-warning tools. Hosted by the World Bank, 17–19 May 2023. Conference page\n  2019Shiny and version control for FAO consultantsTraining on building Shiny dashboards and working with Git, GitHub and Bitbucket."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Luís Gustavo Silva e Silva. Yes, two Silvas: in Brazil many people carry both their mother’s and their father’s surnames. I hold a PhD and an MSc in Statistics from the Universidade Federal de Minas Gerais and a BSc in Statistics from the Universidade Federal de Juiz de Fora.\nMy work sits where statistical method meets production software. I’ve built nowcasting and early-warning tools, NLP classifiers for news and policy documents, small-area and Bayesian spatial models, and many Shiny apps people use every day. Today I’m a Senior Software Engineer and Shiny Career Leader at Appsilon.\nI like problems where the data is large, messy and spread over many sources, and the answer has to reach someone who will act on it."
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About",
+    "section": "Experience",
+    "text": "Experience\n\n  2026–nowAppsilon · Senior Software Engineer and Shiny Career Leader\n  2019–2026FAO, Statistics Division, Data Lab · Data ScientistStatistician from 2019, Data Scientist from 2020. Early-warning indicators, food price nowcasting, news and policy NLP, vulnerability mapping, trade-data pipelines.\n  2018–2019Maio Marketing Integrated Office · Data ScientistOnline predictive models choosing when to show ads, trained with Spark ML on Hadoop in AWS, monitored in Shiny.\n  2017–2018UFMG Medical School · Data Scientist, Research FellowMachine learning and statistical modelling on four million ECGs (CODE study).\n  2015–2017Independent statistical consultingMarketing budget optimisation, a recommender and sales-forecasting web service built with plumber, and an R package for a socio-environmental sustainability index.\n  2011–2017Avalia Educacional (Santillana Brasil) · Statistical CoordinatorItem response theory scoring and balanced incomplete block test designs for large education assessments in Brazil and Mexico; coordinated a team of four.\n  2010–2016UFMG, Department of Computer Science · Research FellowInfoSAS anomaly detection for the Ministry of Health; spGoogle and aRouca R packages.\n  2010–2011CAEd, Universidade Federal de Juiz de Fora · Educational Measurement AnalystItem response theory and hierarchical models on national assessments of about half a million students."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\n  2013–2017PhD in Statistics · Universidade Federal de Minas GeraisThesis: COWORDS, a probabilistic model for text visualization. Research visit at Simon Fraser University, Canada.\n  2011–2013MSc in Statistics · Universidade Federal de Minas GeraisR and Google Maps for georeferenced health data. First place, Science and Technology Incentive Award for the SUS.\n  2007–2010BSc in Statistics · Universidade Federal de Juiz de ForaRegression estimators for skewed data, with the EM algorithm."
+  },
+  {
+    "objectID": "about.html#languages",
+    "href": "about.html#languages",
+    "title": "About",
+    "section": "Languages",
+    "text": "Languages\nPortuguese (native), English (fluent), Spanish (intermediate)."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\nhello@lgsilvaesilva.com · LinkedIn · GitHub · Google Scholar"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Papers",
+    "section": "",
+    "text": "Articles and chapters\n\n  2024Food price inflation nowcasting and monitoringSilva e Silva, L. G., Mongeau Ospina, C. A. & Fabi, C. Statistical Journal of the IAOS, 40(2), 325–339.doi:10.3233/SJI-230083\n  2022Assessment of the impact of the implementation of a pre-hospital ambulance system on acute myocardial infarction mortality in a developing countryVieira, R. C. P., Marcolino, M. S., Silva e Silva, L. G., Pereira, D. N., Nascimento, B. R., Jorge, A. O. & Ribeiro, A. L. P. Arquivos Brasileiros de Cardiologia, 119(5), 756–763. Best Original Article 2022, SBC Awards.doi:10.36660/abc.20210953\n  2022The FAO Data Lab on statistical innovation and the use of big data for the production of international statisticsFabi, C., Mongeau Ospina, C. A., Rosero Moncayo, J. & Silva e Silva, L. G. Statistical Journal of the IAOS, 38(3), 995–1007.doi:10.3233/SJI-220052\n  2018COWORDS: a probabilistic model for multiple word cloudsSilva e Silva, L. G. & Assunção, R. M. Journal of Applied Statistics, 45(15), 2697–2717.doi:10.1080/02664763.2018.1435633\n  2014Spatial analysisAssunção, R. M., Costa, M. A., Prates, M. O. & Silva e Silva, L. G. In A. Charpentier (Ed.), Computational Actuarial Science with R (pp. 207–255). CRC Press.doi:10.1201/b17230-11\n\n\nConference abstracts\n\n  2019Evaluation of the impact of the implementation of a pre-hospital ambulance system on acute myocardial infarction mortalityVieira, R. C. P., Marcolino, M. S., Silva e Silva, L. G., Jorge, A. O. & Ribeiro, A. L. P. European Heart Journal, 40 (Suppl 1), P5520.doi:10.1093/eurheartj/ehz746.0468\n  2018Clinical outcomes in digital electrocardiography: evaluation of mortality in atrial fibrillation (CODE study)Paixão, G., Silva e Silva, L. G., et al. Circulation, 138 (Suppl 1), abstract 16594.doi:10.1161/circ.138.suppl_1.16594\n\n\nTheses\n\n  2017COWORDS: a probabilistic model for text visualizationPhD thesis in Statistics, Universidade Federal de Minas Gerais. Advisor: Renato M. Assunção.PDF\n  2013New tools for visualization of georeferenced data: an integration between R and Google MapsMSc dissertation in Statistics, Universidade Federal de Minas Gerais. First place, Science and Technology Incentive Award for the SUS, 2013."
+  },
+  {
+    "objectID": "work/amis-media.html",
+    "href": "work/amis-media.html",
+    "title": "Media sentiment for agricultural markets",
+    "section": "",
+    "text": "WhereFAO Data Lab, for AMIS\n  When2026\n  RolePipeline, classifiers, explorer app\n  StackPython, R, Shiny, LLMs, Solr"
+  },
+  {
+    "objectID": "work/amis-media.html#the-problem",
+    "href": "work/amis-media.html#the-problem",
+    "title": "Media sentiment for agricultural markets",
+    "section": "The problem",
+    "text": "The problem\nMarket analysts follow wheat, maize, rice, soybeans, vegetable oils and fertilizers. They need to know when media coverage of a commodity shifts, and why, without reading thousands of articles."
+  },
+  {
+    "objectID": "work/amis-media.html#what-i-built",
+    "href": "work/amis-media.html#what-i-built",
+    "title": "Media sentiment for agricultural markets",
+    "section": "What I built",
+    "text": "What I built\n\nNew news sources added to the ingestion pipeline, harmonised with the existing news database.\nFine-tuned commodity classifiers and thematic classifiers (production, trade, utilization, stocks), applied to article chunks so that an article mentioning several commodities is tagged precisely. Commodity-theme pairs such as Wheat + Trade are assigned only when both signals appear in the same passage.\nTraining data built with large language models as labellers of real news excerpts, guided by written annotation rules, then reviewed and compared with expert judgement.\nThe AMIS Media Sentiment Explorer, a Shiny app for media volume, sentiment, country attention, keywords and narratives, with monthly indicators and weekly ones where volumes allow."
+  },
+  {
+    "objectID": "work/amis-media.html#validation",
+    "href": "work/amis-media.html#validation",
+    "title": "Media sentiment for agricultural markets",
+    "section": "Validation",
+    "text": "Validation\nThe unified classifier, a multilingual XLM-R model that tags six commodities and four themes in one pass, reaches a macro F1 of 0.82 on held-out test data, with per-label F1 from 0.67 (stocks) to 0.91 (fertilizers). The model and its full evaluation are public on Hugging Face, alongside the single-label commodity and theme classifiers.\nModel outputs were also checked against expert labels and against market-fundamentals proxies. One case study followed how coverage of shipping risk in the Strait of Hormuz surfaced in fertilizer market narratives.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Vulnerability and nutrition risk maps"
+  },
+  {
+    "objectID": "work/code-ecg.html",
+    "href": "work/code-ecg.html",
+    "title": "CODE: outcomes in digital electrocardiography",
+    "section": "",
+    "text": "WhereUFMG Medical School\n  When2017–2018\n  RoleData scientist, research fellow\n  Data4M+ digital ECGs"
+  },
+  {
+    "objectID": "work/code-ecg.html#the-study",
+    "href": "work/code-ecg.html#the-study",
+    "title": "CODE: outcomes in digital electrocardiography",
+    "section": "The study",
+    "text": "The study\nThe Clinical Outcomes in Digital Electrocardiography (CODE) study is a retrospective study built on the digital ECG database of the Telehealth Network of Minas Gerais. The network serves more than 800 municipalities and has recorded more than four million ECGs since 2006."
+  },
+  {
+    "objectID": "work/code-ecg.html#my-role",
+    "href": "work/code-ecg.html#my-role",
+    "title": "CODE: outcomes in digital electrocardiography",
+    "section": "My role",
+    "text": "My role\nFinding patterns that improve medical prognosis, using machine learning and statistical modelling, starting with mortality in patients with atrial fibrillation."
+  },
+  {
+    "objectID": "work/code-ecg.html#related-work",
+    "href": "work/code-ecg.html#related-work",
+    "title": "CODE: outcomes in digital electrocardiography",
+    "section": "Related work",
+    "text": "Related work\n\nPaixão, G., Silva e Silva, L. G., et al. (2018). Clinical outcomes in digital electrocardiography: evaluation of mortality in atrial fibrillation. Circulation 138 (Suppl 1), abstract 16594. doi:10.1161/circ.138.suppl_1.16594\nWith the same group: the effect of a pre-hospital ambulance system on heart-attack mortality, which won Best Original Article 2022 in Arquivos Brasileiros de Cardiologia (doi:10.36660/abc.20210953).\n\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Arouca and spGoogle: mapping Brazil's health workforce"
+  },
+  {
+    "objectID": "work/fairsplit.html",
+    "href": "work/fairsplit.html",
+    "title": "FairSplit",
+    "section": "",
+    "text": "WithDouglas R. Mesquita Azevedo\n  When2021\n  StackR, Shiny, optimisation\n  RecognitionHonorable Mention, Shiny Contest 2021"
+  },
+  {
+    "objectID": "work/fairsplit.html#what-it-does",
+    "href": "work/fairsplit.html#what-it-does",
+    "title": "FairSplit",
+    "section": "What it does",
+    "text": "What it does\nFairSplit divides a group into teams that are as balanced as possible across several attributes (skill, experience, background and so on), rather than one attribute at a time."
+  },
+  {
+    "objectID": "work/fairsplit.html#recognition",
+    "href": "work/fairsplit.html#recognition",
+    "title": "FairSplit",
+    "section": "Recognition",
+    "text": "Recognition\nHonorable Mention in the 3rd Annual Shiny Contest, run by Posit (then RStudio) in 2021. See the contest results and the submission.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:Daily food price acceleration and nowcasting"
+  },
+  {
+    "objectID": "work/food-prices.html",
+    "href": "work/food-prices.html",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "",
+    "text": "WhereFAO Data Lab, Statistics Division\n  When2020–2026\n  RoleDesign, modelling, dashboard, maintenance\n  StackR, Shiny, time series, cloud jobs"
+  },
+  {
+    "objectID": "work/food-prices.html#the-problem",
+    "href": "work/food-prices.html#the-problem",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "The problem",
+    "text": "The problem\nOfficial food price indices arrive weeks after the month ends. During the COVID-19 pandemic, FAO needed to know sooner where food prices were moving abnormally, while there was still time to act."
+  },
+  {
+    "objectID": "work/food-prices.html#what-i-built",
+    "href": "work/food-prices.html#what-i-built",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "What I built",
+    "text": "What I built\nTwo linked tools, published on the FAO Data Lab as part of FAO’s analytics on the pandemic’s impact on food chains:\n\nDaily Food Price Acceleration Monitor. Flags abnormal growth or acceleration in food prices over the last days or weeks, country by country, using daily price data.\nFood price nowcasting. Estimates current food price inflation from daily data before the official monthly figures are released.\n\nThe pipeline runs automatically and feeds an interactive dashboard. In 2024 the exchange-rate provider it depended on was discontinued; I moved the pipeline to a new source covering 191 currencies, with no interruption to the dashboard."
+  },
+  {
+    "objectID": "work/food-prices.html#method",
+    "href": "work/food-prices.html#method",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "Method",
+    "text": "Method\nDaily series are cleaned, converted to a common currency and aggregated. Acceleration is measured on smoothed growth rates against each series’ own history, and nowcasts combine the daily signal with the official monthly index."
+  },
+  {
+    "objectID": "work/food-prices.html#outcome",
+    "href": "work/food-prices.html#outcome",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "Outcome",
+    "text": "Outcome\nThe method is published as Food price inflation nowcasting and monitoring (Statistical Journal of the IAOS, 2024, doi:10.3233/SJI-230083). The tool has been maintained in production through 2026."
+  },
+  {
+    "objectID": "work/food-prices.html#see-it-live",
+    "href": "work/food-prices.html#see-it-live",
+    "title": "Daily food price acceleration and nowcasting",
+    "section": "See it live",
+    "text": "See it live\n\nDaily Food Prices Monitoring and Food Inflation Nowcasting, on the FAO Data Lab\nThe tool itself\n\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:News sentiment for food and agriculture"
+  },
+  {
+    "objectID": "work/infosas.html",
+    "href": "work/infosas.html",
+    "title": "InfoSAS: anomaly detection for the SUS",
+    "section": "",
+    "text": "WhereUFMG, Department of Computer Science\n  When2012–2016\n  RoleResearch assistant, time-series methods\n  FundingBrazilian Ministry of Health"
+  },
+  {
+    "objectID": "work/infosas.html#the-problem",
+    "href": "work/infosas.html#the-problem",
+    "title": "InfoSAS: anomaly detection for the SUS",
+    "section": "The problem",
+    "text": "The problem\nBrazil’s Unified Health System (SUS) pays thousands of providers for millions of procedures. The Ministry of Health wanted an automatic way to flag anomalies and possible fraud in those payments."
+  },
+  {
+    "objectID": "work/infosas.html#what-i-did",
+    "href": "work/infosas.html#what-i-did",
+    "title": "InfoSAS: anomaly detection for the SUS",
+    "section": "What I did",
+    "text": "What I did\nAs part of a team of statisticians and computer scientists, I developed and implemented time-series methods and the analysis and visualisation of results. There was one series for each provider and each specific procedure: tens of thousands of series, too diverse for any single model such as ARIMA or a latent-structure Bayesian model."
+  },
+  {
+    "objectID": "work/infosas.html#method",
+    "href": "work/infosas.html#method",
+    "title": "InfoSAS: anomaly detection for the SUS",
+    "section": "Method",
+    "text": "Method\nSeveral detection methods, each suited to different series behaviour, were combined into global scores that rank providers and procedures for review. The project taught me to treat a vast, heterogeneous dataset as many problems at once.\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:CODE: outcomes in digital electrocardiography"
+  },
+  {
+    "objectID": "work/policy-nlp.html",
+    "href": "work/policy-nlp.html",
+    "title": "Reading policy documents at scale",
+    "section": "",
+    "text": "WhereFAO Data Lab, with FAO policy teams\n  When2020–2025\n  RoleMethods, models, APIs\n  StackR, Python, sentence transformers, SetFit"
+  },
+  {
+    "objectID": "work/policy-nlp.html#the-problem",
+    "href": "work/policy-nlp.html#the-problem",
+    "title": "Reading policy documents at scale",
+    "section": "The problem",
+    "text": "The problem\nCountries publish thousands of policy documents. Policy analysts need to know which ones address a goal, a target or a type of measure, and reading them all by hand does not scale."
+  },
+  {
+    "objectID": "work/policy-nlp.html#what-i-built",
+    "href": "work/policy-nlp.html#what-i-built",
+    "title": "Reading policy documents at scale",
+    "section": "What I built",
+    "text": "What I built\n\nParis21 indicator. I rebuilt and extended the tool that measures how food and agricultural statistics are used in policy documents from FAOLEX. It added graded levels of statistical use, from simple mentions to analytical use.\nMetroPolicy (Measure Topic Relevance in Policy Documents). A generalisation of that approach to any topic, with a Shiny interface.\nPolicy classifiers. In collaboration with FAO’s policy analysis team, models that tag policy frameworks and decisions with:\n\nthe actions in FAO’s roadmap for achieving SDG 2 without breaching the 1.5 °C threshold\nthe Sustainable Development Goals and targets they address\nG20 policy instrument types.\n\nThe models are served through APIs and a batch workflow."
+  },
+  {
+    "objectID": "work/policy-nlp.html#method",
+    "href": "work/policy-nlp.html#method",
+    "title": "Reading policy documents at scale",
+    "section": "Method",
+    "text": "Method\nDocuments are split into sentences, embedded with sentence transformers and compared with rich descriptions of each target concept. Few-shot models (SetFit) are trained with expert-written and synthetic examples. Experts review the flagged passages to calibrate thresholds."
+  },
+  {
+    "objectID": "work/policy-nlp.html#see-it",
+    "href": "work/policy-nlp.html#see-it",
+    "title": "Reading policy documents at scale",
+    "section": "See it",
+    "text": "See it\n\nBuilding Metrics on Policy: MetroPolicy, built with PARIS21, the OECD and FAO’s Office of the Chief Statistician\nSeveral of the policy classifiers are public on Hugging Face\n\n\n  Working on something like this? Let's talk.\n  \n    hello@lgsilvaesilva.com\n    All projects\n  \n  Next:COWORDS: comparable word clouds"
+  }
+]

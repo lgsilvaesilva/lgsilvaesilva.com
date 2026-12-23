@@ -2,6 +2,12 @@
 pagetitle: "Statistician and data scientist"
 description: "PhD statistician and Senior Software Engineer at Appsilon. Seven years at the FAO Data Lab building early-warning tools for food prices, news and policy."
 page-layout: custom
+open-graph:
+  title: "Luís G. Silva e Silva · Statistician and data scientist"
+twitter-card:
+  title: "Luís G. Silva e Silva · Statistician and data scientist"
+include-in-header:
+  text: '<meta property="og:url" content="https://lgsilvaesilva.com/"><meta property="og:type" content="website">'
 include-after-body:
   text: '<script src="assets/scope.js" defer></script>'
 ---

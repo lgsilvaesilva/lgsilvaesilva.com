@@ -8,13 +8,21 @@ project:
     - CNAME
     - assets/fonts/
     - assets/portrait-640.jpg
+    - assets/og-card.png
 
 website:
   title: "Luís G. Silva e Silva"
   description: "Statistician and data scientist. Early-warning, NLP and Shiny tools for food security and public health."
   site-url: "https://lgsilvaesilva.com"
   favicon: assets/favicon.svg
-  open-graph: true
+  image: assets/og-card.png
+  image-alt: "Luís G. Silva e Silva, statistician and data scientist. Signal from noise. lgsilvaesilva.com"
+  open-graph:
+    locale: en_US
+    image-width: 1200
+    image-height: 630
+  twitter-card:
+    card-style: summary_large_image
   page-navigation: false
   navbar:
     title: "lgsilvaesilva"
